@@ -26,7 +26,7 @@ You can refer to the ``Makefile`` to find out the details about how to build the
 how to start a container for the ATF build environment. You can make changes to the Makefile
 or set the environment variable VOL1 to define a Docker volume which can be used for the build.
 After you start the container, the home folder ``/home/aosp`` is the mount pointer of Docker volume.
-You can get the ATF code the build ATF under ``/home/aosp``. Please refer to the ATF documents about
+You can get the ATF code to build ATF under ``/home/aosp``. Please refer to the ATF documents about
 the build procedure.
 
 Docker image to test ATF build
